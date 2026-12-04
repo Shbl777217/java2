@@ -17,3 +17,17 @@ const _0x1b44f3=_0x2e04;(function(_0xb53625,_0x20ddb7){const _0x42db6c=_0x2e04,_
 
 
 
+
+
+$(`
+<style>
+#chats{background-color:#d4cfd2!important;background-image: url(https://files.catbox.moe/xkwlyt.png);
+  background-size: 100%;}
+
+
+</style>`).insertBefore('body');
+
+
+
+
+
